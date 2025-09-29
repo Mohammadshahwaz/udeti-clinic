@@ -1,31 +1,32 @@
-"use client";
+'use client'
 
-import React from "react";
-import { Box, Typography, Button } from "@mui/material";
-import { useTheme } from "@mui/material/styles";
+import React from 'react'
+
+import { Box, Typography, Button } from '@mui/material'
+
+import { useTheme } from '@mui/material/styles'
 
 const PricingSection = () => {
-  const theme = useTheme();
+  const theme = useTheme()
 
   return (
     <Box
-      id="pricing"
+      id='pricing'
       sx={{
-        backgroundColor:
-          theme.colorSchemes.light.palette.customDarkGreen?.main || "#085142",
-        padding: "60px 20px",
-        textAlign: "center",
-        width: "100%",
-        minHeight: "100vh",
+        backgroundColor: theme.colorSchemes.light.palette.customDarkGreen?.main || '#085142',
+        padding: '60px 20px',
+        textAlign: 'center',
+        width: '100%',
+        minHeight: '100vh'
       }}
     >
       {/* Heading */}
       <Typography
         sx={{
           color: theme.palette.common.white, // safe hai
-          fontSize: "36px",
-          fontFamily: "Poppins, system-ui, sans-serif",
-          margin: "0px 0px 16px",
+          fontSize: '36px',
+          fontFamily: 'Poppins, system-ui, sans-serif',
+          margin: '0px 0px 16px'
         }}
       >
         Choose Your Plan
@@ -34,58 +35,54 @@ const PricingSection = () => {
       {/* Subheading */}
       <Typography
         sx={{
-          color:
-            theme.colorSchemes.light.palette.udetiLight?.main || "#d1fae5",
-          fontSize: "18px",
-          fontFamily: "Inter, system-ui, sans-serif",
-          marginBottom: "40px",
+          color: theme.colorSchemes.light.palette.udetiLight?.main || '#d1fae5',
+          fontSize: '18px',
+          fontFamily: 'Inter, system-ui, sans-serif',
+          marginBottom: '40px'
         }}
       >
-        Flexible pricing options to suit your clinic's needs
+        Flexible pricing options to suit your clinic&apos;s needs
       </Typography>
 
       {/* Cards Container */}
       <Box
         sx={{
-          display: "flex",
-          justifyContent: "center",
-          gap: "40px",
-          flexWrap: "wrap",
+          display: 'flex',
+          justifyContent: 'center',
+          gap: '40px',
+          flexWrap: 'wrap'
         }}
       >
         {/* Monthly Plan Card */}
         <Box
           sx={{
             backgroundColor: theme.palette.common.white,
-            borderRadius: "12px",
-            width: "432px",
-            textAlign: "center",
-            overflow: "hidden",
-            position: "relative",
+            borderRadius: '12px',
+            width: '432px',
+            textAlign: 'center',
+            overflow: 'hidden',
+            position: 'relative'
           }}
         >
           {/* Orange Top Line */}
           <Box
             sx={{
-              height: "8px",
-              width: "100%",
-              backgroundColor:
-                theme.colorSchemes.light.palette.customOrange?.main ||
-                "#f97316",
+              height: '8px',
+              width: '100%',
+              backgroundColor: theme.colorSchemes.light.palette.customOrange?.main || '#f97316'
             }}
           />
 
           {/* Content */}
-          <Box sx={{ padding: "24px" }}>
+          <Box sx={{ padding: '24px' }}>
             {/* Title */}
             <Typography
               sx={{
-                color:
-                  theme.colorSchemes.light.palette.customDark?.main || "#222a3a",
-                fontSize: "24px",
+                color: theme.colorSchemes.light.palette.customDark?.main || '#222a3a',
+                fontSize: '24px',
                 fontWeight: 600,
-                fontFamily: "Poppins, system-ui, sans-serif",
-                margin: "0px 0px 8px",
+                fontFamily: 'Poppins, system-ui, sans-serif',
+                margin: '0px 0px 8px'
               }}
             >
               Udeti Monthly
@@ -94,11 +91,10 @@ const PricingSection = () => {
             {/* Subtitle */}
             <Typography
               sx={{
-                color:
-                  theme.colorSchemes.light.palette.customGray?.main || "#65758b",
-                fontSize: "14px",
-                fontFamily: "Inter, system-ui, sans-serif",
-                margin: "6px 0px 0px",
+                color: theme.colorSchemes.light.palette.customGray?.main || '#65758b',
+                fontSize: '14px',
+                fontFamily: 'Inter, system-ui, sans-serif',
+                margin: '6px 0px 0px'
               }}
             >
               Perfect for getting started
@@ -108,23 +104,19 @@ const PricingSection = () => {
             <Box sx={{ mt: 2 }}>
               <Typography
                 sx={{
-                  color:
-                    theme.colorSchemes.light.palette.customDark?.main ||
-                    "#222a3a",
-                  fontSize: "36px",
+                  color: theme.colorSchemes.light.palette.customDark?.main || '#222a3a',
+                  fontSize: '36px',
                   fontWeight: 700,
-                  fontFamily: "Inter, system-ui, sans-serif",
+                  fontFamily: 'Inter, system-ui, sans-serif'
                 }}
               >
                 ₹300
               </Typography>
               <Typography
                 sx={{
-                  color:
-                    theme.colorSchemes.light.palette.customGray?.main ||
-                    "#65758b",
-                  fontSize: "14px",
-                  fontFamily: "Inter, system-ui, sans-serif",
+                  color: theme.colorSchemes.light.palette.customGray?.main || '#65758b',
+                  fontSize: '14px',
+                  fontFamily: 'Inter, system-ui, sans-serif'
                 }}
               >
                 /month
@@ -132,11 +124,10 @@ const PricingSection = () => {
             </Box>
             <Typography
               sx={{
-                color:
-                  theme.colorSchemes.light.palette.customGray?.main || "#65758b",
-                fontSize: "14px",
-                fontFamily: "Inter, system-ui, sans-serif",
-                mt: "4px",
+                color: theme.colorSchemes.light.palette.customGray?.main || '#65758b',
+                fontSize: '14px',
+                fontFamily: 'Inter, system-ui, sans-serif',
+                mt: '4px'
               }}
             >
               Billed monthly
@@ -146,40 +137,37 @@ const PricingSection = () => {
             <Box
               sx={{
                 mt: 3,
-                display: "flex",
-                flexDirection: "column",
-                gap: "12px",
-                textAlign: "left",
+                display: 'flex',
+                flexDirection: 'column',
+                gap: '12px',
+                textAlign: 'left'
               }}
             >
               {[
-                { text: "No clinic website", type: "cross" },
-                { text: "Full-featured clinic software", type: "check" },
-                { text: "500 SMS included monthly", type: "check" },
-                { text: "Business Hours Support", type: "check" },
-                { text: "ABDM Compliance included", type: "check" },
+                { text: 'No clinic website', type: 'cross' },
+                { text: 'Full-featured clinic software', type: 'check' },
+                { text: '500 SMS included monthly', type: 'check' },
+                { text: 'Business Hours Support', type: 'check' },
+                { text: 'ABDM Compliance included', type: 'check' }
               ].map((item, index) => (
-                <Box key={index} sx={{ display: "flex", alignItems: "center" }}>
+                <Box key={index} sx={{ display: 'flex', alignItems: 'center' }}>
                   <Box
                     sx={{
-                      width: "16.67px",
-                      height: "16.67px",
-                      borderRadius: "50%",
+                      width: '16.67px',
+                      height: '16.67px',
+                      borderRadius: '50%',
                       backgroundColor:
-                        item.type === "check"
-                          ? theme.colorSchemes.light.palette.customEmerald
-                              ?.main || "#10b981"
+                        item.type === 'check'
+                          ? theme.colorSchemes.light.palette.customEmerald?.main || '#10b981'
                           : theme.palette.error.main,
-                      marginRight: "12px",
+                      marginRight: '12px'
                     }}
                   />
                   <Typography
                     sx={{
-                      color:
-                        theme.colorSchemes.light.palette.customDeepDark?.main ||
-                        "#222131",
-                      fontSize: "16px",
-                      fontFamily: "Inter, system-ui, sans-serif",
+                      color: theme.colorSchemes.light.palette.customDeepDark?.main || '#222131',
+                      fontSize: '16px',
+                      fontFamily: 'Inter, system-ui, sans-serif'
                     }}
                   >
                     {item.text}
@@ -190,25 +178,21 @@ const PricingSection = () => {
 
             {/* Button */}
             <Button
-              variant="contained"
+              variant='contained'
               sx={{
-                backgroundColor:
-                  theme.colorSchemes.light.palette.customOrange?.main ||
-                  "#f97316",
+                backgroundColor: theme.colorSchemes.light.palette.customOrange?.main || '#f97316',
                 color: theme.palette.common.white,
-                fontSize: "14px",
-                fontFamily: "Inter, system-ui, sans-serif",
-                width: "384px",
-                height: "44px",
-                textTransform: "none",
-                borderRadius: "8px",
+                fontSize: '14px',
+                fontFamily: 'Inter, system-ui, sans-serif',
+                width: '384px',
+                height: '44px',
+                textTransform: 'none',
+                borderRadius: '8px',
                 mt: 4,
-                padding: "0px 32px",
-                "&:hover": {
-                  backgroundColor:
-                    theme.colorSchemes.light.palette.customOrangeDark?.main ||
-                    "#ea6512",
-                },
+                padding: '0px 32px',
+                '&:hover': {
+                  backgroundColor: theme.colorSchemes.light.palette.customOrangeDark?.main || '#ea6512'
+                }
               }}
             >
               Start Monthly Plan
@@ -220,55 +204,50 @@ const PricingSection = () => {
         <Box
           sx={{
             backgroundColor: theme.palette.common.white,
-            borderRadius: "12px",
-            width: "432px",
-            textAlign: "center",
-            overflow: "hidden",
-            position: "relative",
+            borderRadius: '12px',
+            width: '432px',
+            textAlign: 'center',
+            overflow: 'hidden',
+            position: 'relative'
           }}
         >
           {/* Green Top Line */}
           <Box
             sx={{
-              height: "8px",
-              width: "100%",
-              backgroundColor:
-                theme.colorSchemes.light.palette.customEmerald?.main ||
-                "#10b981",
+              height: '8px',
+              width: '100%',
+              backgroundColor: theme.colorSchemes.light.palette.customEmerald?.main || '#10b981'
             }}
           />
 
           {/* Most Popular Badge */}
           <Box
             sx={{
-              position: "absolute",
-              top: "12px",
-              right: "12px",
-              backgroundColor:
-                theme.colorSchemes.light.palette.customEmerald?.main ||
-                "#10b981",
+              position: 'absolute',
+              top: '12px',
+              right: '12px',
+              backgroundColor: theme.colorSchemes.light.palette.customEmerald?.main || '#10b981',
               color: theme.palette.common.white,
-              fontSize: "12px",
-              fontFamily: "Inter, system-ui, sans-serif",
-              padding: "4px 12px",
-              borderRadius: "20px",
-              fontWeight: 600,
+              fontSize: '12px',
+              fontFamily: 'Inter, system-ui, sans-serif',
+              padding: '4px 12px',
+              borderRadius: '20px',
+              fontWeight: 600
             }}
           >
             ★ Most Popular
           </Box>
 
           {/* Content */}
-          <Box sx={{ padding: "24px" }}>
+          <Box sx={{ padding: '24px' }}>
             {/* Title */}
             <Typography
               sx={{
-                color:
-                  theme.colorSchemes.light.palette.customDark?.main || "#222a3a",
-                fontSize: "24px",
+                color: theme.colorSchemes.light.palette.customDark?.main || '#222a3a',
+                fontSize: '24px',
                 fontWeight: 600,
-                fontFamily: "Poppins, system-ui, sans-serif",
-                margin: "0px 0px 8px",
+                fontFamily: 'Poppins, system-ui, sans-serif',
+                margin: '0px 0px 8px'
               }}
             >
               Udeti Annual
@@ -277,11 +256,10 @@ const PricingSection = () => {
             {/* Subtitle */}
             <Typography
               sx={{
-                color:
-                  theme.colorSchemes.light.palette.customGray?.main || "#65758b",
-                fontSize: "14px",
-                fontFamily: "Inter, system-ui, sans-serif",
-                margin: "6px 0px 0px",
+                color: theme.colorSchemes.light.palette.customGray?.main || '#65758b',
+                fontSize: '14px',
+                fontFamily: 'Inter, system-ui, sans-serif',
+                margin: '6px 0px 0px'
               }}
             >
               All set for the year
@@ -291,23 +269,19 @@ const PricingSection = () => {
             <Box sx={{ mt: 2 }}>
               <Typography
                 sx={{
-                  color:
-                    theme.colorSchemes.light.palette.customDark?.main ||
-                    "#222a3a",
-                  fontSize: "36px",
+                  color: theme.colorSchemes.light.palette.customDark?.main || '#222a3a',
+                  fontSize: '36px',
                   fontWeight: 700,
-                  fontFamily: "Inter, system-ui, sans-serif",
+                  fontFamily: 'Inter, system-ui, sans-serif'
                 }}
               >
                 ₹2,400
               </Typography>
               <Typography
                 sx={{
-                  color:
-                    theme.colorSchemes.light.palette.customGray?.main ||
-                    "#65758b",
-                  fontSize: "14px",
-                  fontFamily: "Inter, system-ui, sans-serif",
+                  color: theme.colorSchemes.light.palette.customGray?.main || '#65758b',
+                  fontSize: '14px',
+                  fontFamily: 'Inter, system-ui, sans-serif'
                 }}
               >
                 /year
@@ -317,38 +291,32 @@ const PricingSection = () => {
             {/* Striked price & Discount */}
             <Box
               sx={{
-                display: "flex",
-                alignItems: "center",
-                gap: "10px",
+                display: 'flex',
+                alignItems: 'center',
+                gap: '10px',
                 mt: 1,
-                justifyContent: "center",
+                justifyContent: 'center'
               }}
             >
               <Typography
                 sx={{
-                  textDecoration: "line-through",
-                  color:
-                    theme.colorSchemes.light.palette.customGray?.main ||
-                    "#65758b",
-                  fontSize: "14px",
-                  fontFamily: "Inter, system-ui, sans-serif",
+                  textDecoration: 'line-through',
+                  color: theme.colorSchemes.light.palette.customGray?.main || '#65758b',
+                  fontSize: '14px',
+                  fontFamily: 'Inter, system-ui, sans-serif'
                 }}
               >
                 ₹3,600/year
               </Typography>
               <Box
                 sx={{
-                  backgroundColor:
-                    theme.colorSchemes.light.palette.udetiLight?.main ||
-                    "#d1fae5",
-                  color:
-                    theme.colorSchemes.light.palette.customTealDark?.main ||
-                    "#047857",
-                  fontSize: "12px",
-                  fontFamily: "Inter, system-ui, sans-serif",
-                  padding: "2px 10px",
-                  borderRadius: "20px",
-                  fontWeight: 600,
+                  backgroundColor: theme.colorSchemes.light.palette.udetiLight?.main || '#d1fae5',
+                  color: theme.colorSchemes.light.palette.customTealDark?.main || '#047857',
+                  fontSize: '12px',
+                  fontFamily: 'Inter, system-ui, sans-serif',
+                  padding: '2px 10px',
+                  borderRadius: '20px',
+                  fontWeight: 600
                 }}
               >
                 Save ₹1,200
@@ -359,38 +327,34 @@ const PricingSection = () => {
             <Box
               sx={{
                 mt: 3,
-                display: "flex",
-                flexDirection: "column",
-                gap: "12px",
-                textAlign: "left",
+                display: 'flex',
+                flexDirection: 'column',
+                gap: '12px',
+                textAlign: 'left'
               }}
             >
               {[
-                "Free Premium clinic website",
-                "Full-featured clinic software",
-                "500 SMS included monthly",
-                "Business Hours Support",
-                "ABDM Compliance included",
+                'Free Premium clinic website',
+                'Full-featured clinic software',
+                '500 SMS included monthly',
+                'Business Hours Support',
+                'ABDM Compliance included'
               ].map((text, index) => (
-                <Box key={index} sx={{ display: "flex", alignItems: "center" }}>
+                <Box key={index} sx={{ display: 'flex', alignItems: 'center' }}>
                   <Box
                     sx={{
-                      width: "16.67px",
-                      height: "16.67px",
-                      borderRadius: "50%",
-                      backgroundColor:
-                        theme.colorSchemes.light.palette.customEmerald?.main ||
-                        "#10b981",
-                      marginRight: "12px",
+                      width: '16.67px',
+                      height: '16.67px',
+                      borderRadius: '50%',
+                      backgroundColor: theme.colorSchemes.light.palette.customEmerald?.main || '#10b981',
+                      marginRight: '12px'
                     }}
                   />
                   <Typography
                     sx={{
-                      color:
-                        theme.colorSchemes.light.palette.customDeepDark?.main ||
-                        "#222131",
-                      fontSize: "16px",
-                      fontFamily: "Inter, system-ui, sans-serif",
+                      color: theme.colorSchemes.light.palette.customDeepDark?.main || '#222131',
+                      fontSize: '16px',
+                      fontFamily: 'Inter, system-ui, sans-serif'
                     }}
                   >
                     {text}
@@ -401,25 +365,21 @@ const PricingSection = () => {
 
             {/* Button */}
             <Button
-              variant="contained"
+              variant='contained'
               sx={{
-                backgroundColor:
-                  theme.colorSchemes.light.palette.customEmerald?.main ||
-                  "#10b981",
+                backgroundColor: theme.colorSchemes.light.palette.customEmerald?.main || '#10b981',
                 color: theme.palette.common.white,
-                fontSize: "14px",
-                fontFamily: "Inter, system-ui, sans-serif",
-                width: "384px",
-                height: "44px",
-                textTransform: "none",
-                borderRadius: "8px",
+                fontSize: '14px',
+                fontFamily: 'Inter, system-ui, sans-serif',
+                width: '384px',
+                height: '44px',
+                textTransform: 'none',
+                borderRadius: '8px',
                 mt: 4,
-                padding: "0px 32px",
-                "&:hover": {
-                  backgroundColor:
-                    theme.colorSchemes.light.palette.customGreen?.main ||
-                    "#0ea176",
-                },
+                padding: '0px 32px',
+                '&:hover': {
+                  backgroundColor: theme.colorSchemes.light.palette.customGreen?.main || '#0ea176'
+                }
               }}
             >
               Start Annual Plan
@@ -432,15 +392,15 @@ const PricingSection = () => {
       <Typography
         sx={{
           color: theme.palette.common.white,
-          fontSize: "12px",
-          fontFamily: "Inter, system-ui, sans-serif",
-          marginTop: "24px",
+          fontSize: '12px',
+          fontFamily: 'Inter, system-ui, sans-serif',
+          marginTop: '24px'
         }}
       >
         * Website Domain name charges apply separately and to be paid to third party
       </Typography>
     </Box>
-  );
-};
+  )
+}
 
-export default PricingSection;
+export default PricingSection

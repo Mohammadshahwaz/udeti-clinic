@@ -3,6 +3,7 @@ import type { ChildrenType } from '@core/types'
 
 // Component Imports
 import Providers from '@components/Providers'
+
 import BlankLayout from '@layouts/BlankLayout'
 
 // Util Imports
