@@ -30,11 +30,10 @@ const Layout = async ({ children }: ChildrenType) => {
   const mode = getMode()
   const systemMode = getSystemMode()
 
-
-  const session: string | null = 'token';
+  const session: string | null = 'token'
 
   if (!session) {
-    redirect('/login');
+    redirect('/login')
   }
 
   return (
@@ -46,7 +45,7 @@ const Layout = async ({ children }: ChildrenType) => {
             navigation={<Navigation mode={mode} systemMode={systemMode} />}
             navbar={<Navbar />}
 
-          // footer={<VerticalFooter />}
+            // footer={<VerticalFooter />}
           >
             {children}
           </VerticalLayout>

@@ -147,22 +147,13 @@ declare module '@mui/material/styles' {
     darkerOpacity?: string
   }
 
-  // Palette
+  // ✅ Unified Palette type
   interface Palette {
     background: {
       default: string
       paper: string
       defaultChannel: string
       paperChannel: string
-    }
-    customColors: {
-      bodyBg: string
-      chatBg: string
-      greyLightBg: string
-      inputBorder: string
-      tableHeaderBg: string
-      tooltipText: string
-      trackBg: string
     }
   }
   interface PaletteOptions {
@@ -172,16 +163,8 @@ declare module '@mui/material/styles' {
       defaultChannel?: string
       paperChannel?: string
     }
-    customColors?: {
-      bodyBg?: string
-      chatBg?: string
-      greyLightBg?: string
-      inputBorder?: string
-      tableHeaderBg?: string
-      tooltipText?: string
-      trackBg?: string
-    }
   }
+
   interface PalettePaperChannel {
     paperChannel: string
   }
